@@ -1,0 +1,18 @@
+[package]
+name = "pulsemon-gui-bin"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "pulsemon"
+path = "src/main.rs"
+
+[dependencies]
+pulsemon-collectors.workspace = true
+pulsemon-core.workspace = true
+pulsemon-gui.workspace = true
+pulsemon-ipc.workspace = true
+pulsemon-pal-win11.workspace = true
+pulsemon-plugin-host.workspace = true
+windows-sys.workspace = true

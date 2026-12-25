@@ -1,0 +1,17 @@
+# Rust build artifacts
+/target/
+
+# Packaged release bundles & checksums (reproducible via scripts/package-win11.ps1)
+/dist/
+
+# Local runtime recordings, CSV telemetry logs & temporary files
+*.pmrec
+*.csv
+*.log
+*.tmp
+
+# OS / Editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

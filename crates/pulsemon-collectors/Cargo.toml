@@ -1,0 +1,19 @@
+[package]
+name = "pulsemon-collectors"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[features]
+default = ["cpu", "memory", "gpu", "disk", "network", "process", "sensor"]
+cpu = []
+memory = []
+gpu = []
+disk = []
+network = []
+process = []
+sensor = []
+
+[dependencies]
+pulsemon-core.workspace = true
+pulsemon-pal-win11.workspace = true

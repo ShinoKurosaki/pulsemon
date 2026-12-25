@@ -1,0 +1,12 @@
+[package]
+name = "pulsemon-ipc"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+arc-swap.workspace = true
+pulsemon-core.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+windows-sys.workspace = true

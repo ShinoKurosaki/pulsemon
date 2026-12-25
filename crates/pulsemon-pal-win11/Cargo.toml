@@ -1,0 +1,10 @@
+[package]
+name = "pulsemon-pal-win11"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+pulsemon-core.workspace = true
+serde_json.workspace = true
+windows-sys.workspace = true

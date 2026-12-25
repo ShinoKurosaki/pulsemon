@@ -1,0 +1,10 @@
+[package]
+name = "pulsemon-tui"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+crossterm.workspace = true
+pulsemon-core.workspace = true
+ratatui.workspace = true

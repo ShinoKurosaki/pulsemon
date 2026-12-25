@@ -1,0 +1,13 @@
+[package]
+name = "pulsemon-plugin-sample"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "pulsemon-plugin-uptime"
+path = "src/main.rs"
+
+[dependencies]
+serde_json.workspace = true
+windows-sys = { version = "0.59", features = ["Win32_System_SystemInformation"] }

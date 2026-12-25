@@ -1,0 +1,17 @@
+PackageIdentifier: PulseMon.PulseMon
+PackageVersion: 0.1.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+  - RelativeFilePath: pulsemon.exe
+    PortableCommandAlias: pulsemon-gui
+  - RelativeFilePath: pulsemon.com
+    PortableCommandAlias: pulsemon
+  - RelativeFilePath: pulsemon-svc.exe
+    PortableCommandAlias: pulsemon-svc
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://github.com/example/pulsemon/releases/download/v0.1.0/PulseMon-v0.1.0-win11-x64-portable.zip
+    InstallerSha256: REPLACE_WITH_SHA256_FROM_DIST_SHA256SUMS
+ManifestType: installer
+ManifestVersion: 1.6.0

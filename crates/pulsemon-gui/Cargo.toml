@@ -1,0 +1,14 @@
+[package]
+name = "pulsemon-gui"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+eframe.workspace = true
+egui.workspace = true
+pulsemon-core.workspace = true
+pulsemon-pal-win11.workspace = true
+raw-window-handle = "0.6"
+tray-icon.workspace = true
+windows-sys.workspace = true

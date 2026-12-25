@@ -1,0 +1,16 @@
+[package]
+name = "pulsemon-daemon-bin"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "pulsemon-svc"
+path = "src/main.rs"
+
+[dependencies]
+pulsemon-collectors.workspace = true
+pulsemon-core.workspace = true
+pulsemon-ipc.workspace = true
+pulsemon-pal-win11.workspace = true
+pulsemon-plugin-host.workspace = true

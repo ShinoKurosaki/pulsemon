@@ -1,0 +1,16 @@
+PackageIdentifier: PulseMon.PulseMon
+PackageVersion: 0.1.0
+PackageLocale: en-US
+Publisher: PulseMon Contributors
+PackageName: PulseMon
+License: MIT
+ShortDescription: Lightweight modular Windows 11 performance monitor with native GUI, Mini HUD, System Tray, TUI, and isolated plugins.
+Tags:
+  - performance-monitor
+  - system-monitor
+  - windows-11
+  - tui
+  - gui
+  - rust
+ManifestType: defaultLocale
+ManifestVersion: 1.6.0
