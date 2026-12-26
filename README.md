@@ -1,5 +1,7 @@
 # PulseMon — Lightweight Modular Windows 11 Performance Monitor
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 一款面向 Windows 11 的**极轻量化、模块化、原生 GUI + TUI 双模式**系统性能监视工具（Phase 1–4 全部实现）。
 
 ## 全量能力总览
@@ -43,3 +45,7 @@ Start-Process .\dist\pulsemon-svc.exe -ArgumentList "--log-csv metrics.csv" -Win
 # 运行本机 Windows 11 自耗性能压测基准
 .\scripts\benchmark-win11.ps1 -DurationSec 10
 ```
+
+## 开源协议
+
+本项目基于 [MIT License](LICENSE) 开源。
